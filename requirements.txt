@@ -1,0 +1,10 @@
+streamlit
+langchain
+langgraph
+langchain_google_genai
+langchain_core
+pillow
+pydantic
+flask
+dotenv
+
